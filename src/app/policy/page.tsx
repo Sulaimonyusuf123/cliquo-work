@@ -32,7 +32,7 @@ const PrivacyPolicy: FC = () => {
 
           <h3 className="text-xl font-semibold mt-4">Usage Data</h3>
           <p>
-            We collect information that your browser sends whenever you visit our platform ("Usage Data"). This may include details such as your IP address, browser type, browser version, the pages you visit, the time and date of your visit, and diagnostic data.
+            We collect information that your browser sends whenever you visit our platform (&quot;Usage Data&quot;). This may include details such as your IP address, browser type, browser version, the pages you visit, the time and date of your visit, and diagnostic data.
           </p>
 
           <h3 className="text-xl font-semibold mt-4">Cookies and Tracking Technologies</h3>
