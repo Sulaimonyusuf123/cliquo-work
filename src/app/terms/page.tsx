@@ -1,4 +1,5 @@
 import { FC } from "react";
+import Image from "next/image";
 
 const TermsOfUse: FC = () => {
   return (
@@ -17,8 +18,7 @@ const TermsOfUse: FC = () => {
           <h2 className="text-2xl font-semibold mb-4">Acceptance of Terms</h2>
           <p>
             By accessing or using the Cliquo platform, you agree to comply with
-            and be bound by these Terms and Conditions. Please read them
-            carefully.
+            and be bound by these Terms and Conditions. Please read them carefully.
           </p>
         </section>
 
@@ -194,69 +194,18 @@ const TermsOfUse: FC = () => {
             Cliquo reserves the right to update these Terms of Use at any time, and we encourage you to review them periodically. If you have any questions or concerns regarding these terms, please contact us at [Your Contact Information].
           </p>
         </section>
-        
+
         <section>
           <h2 className="text-2xl font-semibold mb-4">Termination</h2>
           <p>
-            Cliquo reserves the right to suspend or terminate your account and
-            access to the platform at its sole discretion, without notice, for
-            conduct that it believes violates these terms or is harmful to other
-            users of the platform, Cliquo, or third parties, or for any other
-            reason.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-2xl font-semibold mb-4">
-            Limitation of Liability
-          </h2>
-          <p>
-            Cliquo is provided "as is" and "as available." To the maximum extent
-            permitted by law, Cliquo disclaims all warranties, express or
-            implied, including the implied warranties of merchantability,
-            fitness for a particular purpose, and non-infringement. Cliquo does
-            not guarantee that the platform will be error-free, secure, or
-            available at all times.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-2xl font-semibold mb-4">Indemnification</h2>
-          <p>
-            You agree to indemnify, defend, and hold harmless Cliquo, its
-            officers, directors, employees, and agents from and against any
-            claims, liabilities, damages, losses, and expenses arising out of or
-            in any way connected with your use of the platform, your violation
-            of these terms, or your violation of any rights of another.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-2xl font-semibold mb-4">Governing Law</h2>
-          <p>
-            These terms are governed by and construed in accordance with the
-            laws of Nigeria, without regard to its conflict of law
-            principles. You agree to submit to the exclusive jurisdiction of the
-            courts located in Nigeria to resolve any dispute
-            arising out of these terms or the use of the platform.
-          </p>
-        </section>
-
-        <section>
-          <h2 className="text-2xl font-semibold mb-4">Changes to Terms</h2>
-          <p>
-            Cliquo reserves the right to modify these terms at any time. We will
-            notify you of any changes by posting the new terms on the platform.
-            Your continued use of the platform after such changes constitutes
-            your acceptance of the new terms.
+            Cliquo reserves the right to suspend or terminate your account and access to the platform at its sole discretion, without notice, for conduct that it believes violates these terms or is harmful to other users of the platform, Cliquo, or third parties, or for any other reason.
           </p>
         </section>
 
         <section>
           <h2 className="text-2xl font-semibold mb-4">Contact Information</h2>
           <p>
-            If you have any questions about these Terms and Conditions, please
-            contact us at <span>support@cliquohq.com</span>.
+            If you have any questions about these Terms and Conditions, please contact us at <span>support@cliquohq.com</span>.
           </p>
         </section>
       </main>
