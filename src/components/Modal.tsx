@@ -30,11 +30,12 @@ export const Modal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
     try {
       setIsSubmitting(true);
       await sendEmail({ email, name });
-      setSuccessMessage("Email sent successfully!");
+      await createContact({ email, name }); 
+      setSuccessMessage("Email sent and contact created successfully!");
       setEmail("");
       setName("");
     } catch (error) {
-      setErrorMessage("Failed to send email. Please try again.");
+      setErrorMessage("Failed to send email or create contact. Please try again.");
     } finally {
       setIsSubmitting(false);
     }
@@ -107,7 +108,7 @@ export const Modal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
 
 // Email sending function
 async function sendEmail({ email, name }: { email: string; name: string }) {
-  const apiKey = process.env.NEXT_PUBLIC_BREVO_API_KEY; 
+  const apiKey = process.env.NEXT_PUBLIC_BREVO_API_KEY;
 
   const data = {
     to: [
@@ -133,7 +134,35 @@ async function sendEmail({ email, name }: { email: string; name: string }) {
     });
     return response.data;
   } catch (error) {
-    console.error('Error sending email:', error);
     throw new Error('Failed to send email');
+  }
+}
+
+// Contact creation function
+async function createContact({ email, name }: { email: string; name?: string }) {
+  const apiKey = process.env.NEXT_PUBLIC_BREVO_API_KEY;
+
+  const data = {
+    listIds: [6], 
+    updateEnabled: false,
+    email,
+    attributes: {
+      FNAME: name
+    },
+  };
+
+  console.log(data);
+
+  try {
+    const response = await axios.post('https://api.brevo.com/v3/contacts', data, {
+      headers: {
+        'accept': 'application/json',
+        'api-key': apiKey!,
+        'content-type': 'application/json',
+      },
+    });
+    return response.data;
+  } catch (error) {
+    throw new Error('Failed to create contact');
   }
 }
