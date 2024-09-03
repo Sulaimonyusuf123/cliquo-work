@@ -151,7 +151,6 @@ async function createContact({ email, name }: { email: string; name?: string }) 
     },
   };
 
-  console.log(data);
 
   try {
     const response = await axios.post('https://api.brevo.com/v3/contacts', data, {
