@@ -4,6 +4,7 @@ export const Header = () => {
       <a href="#" className="nav-item">Home</a>
       {/* <a href="#" className="nav-item">Blogs</a> */}
       <a href="#join-waitlist-section" className="nav-item bg-secondary text-white/90 hover:bg-secondary/75 ">Join Wait List</a>
+      <a href="/blog" className="nav-item">Blogs</a>
     </nav>
   </div>;
 };
