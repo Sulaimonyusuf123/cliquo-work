@@ -1,46 +1,101 @@
-import darkSaasLandingPage from "@/assets/images/dark-saas-landing-page.png";
-import lightSaasLandingPage from "@/assets/images/light-saas-landing-page.png";
-import aiStartupLandingPage from "@/assets/images/ai-startup-landing-page.png";
+import React from 'react';
+import Image from 'next/image';
+import Problem1 from '@/assets/images/problem1.png';
+import Problem2 from '@/assets/images/problem2.png';
+import Problem3 from '@/assets/images/problem3.png';
 
-const portfolioProjects = [
-  {
-    company: "Acme Corp",
-    year: "2022",
-    title: "Dark Saas Landing Page",
-    results: [
-      { title: "Enhanced user experience by 40%" },
-      { title: "Improved site speed by 50%" },
-      { title: "Increased mobile traffic by 35%" },
-    ],
-    link: "https://youtu.be/4k7IdSLxh6w",
-    image: darkSaasLandingPage,
-  },
-  {
-    company: "Innovative Co",
-    year: "2021",
-    title: "Light Saas Landing Page",
-    results: [
-      { title: "Boosted sales by 20%" },
-      { title: "Expanded customer reach by 35%" },
-      { title: "Increased brand awareness by 15%" },
-    ],
-    link: "https://youtu.be/7hi5zwO75yc",
-    image: lightSaasLandingPage,
-  },
-  {
-    company: "Quantum Dynamics",
-    year: "2023",
-    title: "AI Startup Landing Page",
-    results: [
-      { title: "Enhanced user experience by 40%" },
-      { title: "Improved site speed by 50%" },
-      { title: "Increased mobile traffic by 35%" },
-    ],
-    link: "https://youtu.be/Z7I5uSRHMHg",
-    image: aiStartupLandingPage,
-  },
-];
+const ProblemStatementSection = () => {
+  return (
+    <div className="bg-gray-50 py-20 px-6">
+      <div className="max-w-6xl mx-auto text-center">
+       
+        <h2 className="text-gray-900 mb-6 font-semibold text-center" style={{fontFamily: 'Inter', fontSize: '22.86px', lineHeight: '100%', letterSpacing: '0%', fontWeight: 600}}>
+          The Problem in Numbers
+        </h2>
+        
+       
+        <p className="text-gray-600 mb-16 max-w-3xl mx-auto font-medium text-center" style={{fontFamily: 'Inter', fontSize: '14.86px', lineHeight: '100%', letterSpacing: '0%', fontWeight: 500}}>
+          Influencer marketing is broken. Here's why brands are creators need a better solution.
+        </p>
 
-export const ProjectsSection = () => {
-  return <div>Projects Section</div>;
+      
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          
+          <div className="flex flex-col items-center">
+            <div className="relative mb-6 inline-block">
+              <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: '45.71px', color: '#023E8A'}}>
+                72%
+              </div>
+              <div className="absolute -top-4 -right-8">
+                <Image 
+                  src={Problem1} 
+                  alt="Problem 1" 
+                  width={36} 
+                  height={36}
+                  className="w-9 h-9"
+                />
+              </div>
+            </div>
+            <p className="max-w-xs text-center" style={{fontFamily: 'Inter', fontSize: '16px', fontWeight: 400, color: '#010119'}}>
+              72% of influencer pitches<br />
+              go unanswered.
+            </p>
+          </div>
+
+         
+          <div className="flex flex-col items-center">
+            <div className="relative mb-6 inline-block">
+              <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: '45.71px', color: '#023E8A'}}>
+                15%
+              </div>
+              <div className="absolute -top-4 -right-8">
+                <Image 
+                  src={Problem2} 
+                  alt="Problem 2" 
+                  width={36} 
+                  height={36}
+                  className="w-9 h-9"
+                />
+              </div>
+            </div>
+            <p className="max-w-xs text-center" style={{fontFamily: 'Inter', fontSize: '16px', fontWeight: 400, color: '#010119'}}>
+              15% of deal value is lost to<br />
+              delays and miscommunication.
+            </p>
+          </div>
+
+        
+          <div className="flex flex-col items-center style={{background: '#FEFEFE'}}">
+            <div className="relative mb-6 inline-block">
+              <div style={{fontFamily: 'Inter', fontWeight: 700, fontSize: '45.71px', color: '#023E8A'}}>
+                7+
+              </div>
+              <div className="absolute -top-4 -right-8">
+                <Image 
+                  src={Problem3} 
+                  alt="Problem 3" 
+                  width={36} 
+                  height={36}
+                  className="w-9 h-9"
+                />
+              </div>
+            </div>
+            <p className="max-w-xs text-center" style={{fontFamily: 'Inter', fontSize: '16px', fontWeight: 400, color: '#010119'}}>
+              7+ different tools are used to<br />
+              manage one campaign.
+            </p>
+          </div>
+        </div>
+
+       
+        <div className="rounded-full px-8 py-4 inline-block" style={{backgroundColor: '#CAF0F8'}}>
+          <p className="font-semibold" style={{fontFamily: 'Inter', fontSize: '18.29px', lineHeight: '100%', letterSpacing: '0%', fontWeight: 600, color: '#0077BE'}}>
+            With Cliquo, everything happens in one place - faster, simpler, and smarter
+          </p>
+        </div>
+      </div>
+    </div>
+  );
 };
+
+export default ProblemStatementSection;

@@ -20,18 +20,18 @@ export const HeroSection = () => {
   return (
     <div className="py-44 md:py-48 lg:py-60 relative z-0 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/10 to-black/70">
-        {/* Background grain image */}
+
         <div
           className="absolute inset-0 -z-30 opacity-5"
           style={{ backgroundImage: `url(${grainImage.src})` }}
         ></div>
-        {/* Hero Rings */}
+
         <div className="size-[620px] hero-ring"></div>
         <div className="size-[820px] hero-ring"></div>
         <div className="size-[1020px] hero-ring"></div>
         <div className="size-[1220px] hero-ring"></div>
 
-        {/* Star and Sparkle Icons using HeroOrbit */}
+
         <HeroOrbit size={600} rotation={-72}>
           <StarIcon className="size-14 md:size-28 text-secondary" />
         </HeroOrbit>
@@ -75,7 +75,7 @@ export const HeroSection = () => {
 
       {/* Content */}
       <div className="container">
-        <div className="flex flex-col items-center">
+        <div className="flex flex-col items-center -mt-16">
           <Image src={Logo} alt="Cliquo Logo" className="size-[70px]" />
           <div className="bg-gray-950 border border-gray-800 items-center gap-4 rounded-lg px-4 py-1.5 inline-flex">
             <div className="bg-secondary size-2.5 rounded-full"></div>
@@ -92,7 +92,6 @@ export const HeroSection = () => {
 
         <SocialMediaLinks />
 
-        {/* Waitlist Section */}
         <div className="flex flex-col items-center mt-8 z-10" id="join-waitlist-section">
           <div className="inline-flex justify-center items-center gap-4 border border-white/15 px-6 h-auto py-3 rounded-xl">
             <span className="font-semibold">
